@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scam Checker</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <meta name="theme-color" content="#12172b">
+  <style>
+    body { margin:0; background:#12172b; color:#fff; font-family:sans-serif; text-align:center; padding-top:40vh; }
+    a { color:#7fd1ff; font-size:18px; }
+  </style>
+  <script>
+    if (window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone) {
+      window.location.replace('https://scam-checker-prachi.streamlit.app/?embed=true');
+    }
+  </script>
+</head>
+<body>
+  <p>Loading Scam Checker...</p>
+  <a href="https://scam-checker-prachi.streamlit.app/?embed=true">Open app</a>
+</body>
+</html>
